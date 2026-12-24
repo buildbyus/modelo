@@ -28,7 +28,7 @@ Cria uma pasta por projeto, com um `project.json` lá dentro. No GitHub, em **Ad
 | `name` | Até 50 letras. É o único obrigatório |
 | `description` | Uma frase, até 140 letras |
 | `language` | A língua em que escreves, como `pt` ou `en` |
-| `tags` | Até 6 hashtags, sem o `#` |
+| `tags` | Até 6 hashtags, sem o `#`. As mais comuns, como `jogo`, `web` ou `python`, são arrumadas por grupos e traduzidas sozinhas |
 | `color` | Uma cor como `#1f7a8c`. [Escolher uma](https://www.google.com/search?q=color+picker) |
 | `pattern` | O tecido: `plain`, `stripes`, `dots` ou `gingham` |
 | `font` | `normal`, `serif`, `rounded` ou `mono` |

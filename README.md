@@ -28,7 +28,7 @@ Create one folder per project, with a `project.json` inside. On GitHub, choose *
 | `name` | Up to 50 letters. The only required field |
 | `description` | One sentence, up to 140 letters |
 | `language` | The language you write in, such as `en` or `pt` |
-| `tags` | Up to 6 hashtags, without the `#` |
+| `tags` | Up to 6 hashtags, without the `#`. Common ones, such as `game`, `web` or `python`, are grouped and translated for you |
 | `color` | A colour such as `#1f7a8c`. [Pick one](https://www.google.com/search?q=color+picker) |
 | `pattern` | The fabric: `plain`, `stripes`, `dots` or `gingham` |
 | `font` | `normal`, `serif`, `rounded` or `mono` |
