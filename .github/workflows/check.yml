@@ -1,25 +1,25 @@
-name: Verificar
+name: Check
 
-# Diz-te o que está mal nos teus ficheiros. Se ficar vermelho, abre-o para veres a explicação.
+# Tells you what is wrong in your files. If it turns red, open it to read why.
 on: push
 
 permissions:
   contents: read
 
 jobs:
-  verificar:
+  check:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v7
         with:
-          path: meu
+          path: mine
           persist-credentials: false
       - uses: actions/checkout@v7
         with:
           repository: buildbyus/buildbyus.github.io
           path: site
           persist-credentials: false
-      - run: node site/gerador/verificar.mjs meu "$DONO"
+      - run: node site/gerador/verificar.mjs mine "$DONO"
         env:
           DONO: ${{ github.event.repository.name }}

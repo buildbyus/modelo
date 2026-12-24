@@ -1,65 +1,77 @@
-# O teu espaço no Build By Us
+# Your space on Build By Us
 
-Cada pasta deste repositório é um projeto no [site](https://buildbyus.github.io). Podes fazer tudo no site do GitHub, também no telemóvel.
+[Português](README.pt.md)
 
-## Publicar o primeiro projeto
+Each folder in this repository is a project on the [site](https://buildbyus.github.io). You can do everything on the GitHub website, on your phone too.
 
-1. Abre a pasta `o-meu-projeto`, depois o `projeto.json`, e carrega no lápis para editar.
-2. Troca os textos pelos teus e muda `"publicar": false` para `"publicar": true`.
-3. Carrega em **Commit changes**.
-4. Para mudar a capa, volta à pasta, escolhe **Add file** e **Upload files**, e envia a tua imagem com o nome `capa.png`.
-5. Edita o `pagina.md` com o texto da página.
+## Publish your first project
 
-O projeto aparece no site em 10 a 15 minutos.
+1. Open the `my-project` folder, then `project.json`, and tap the pencil to edit it.
+2. Replace the texts with yours and change `"publish": false` to `"publish": true`.
+3. Tap **Commit changes**.
+4. To change the cover, go back to the folder, choose **Add file** and **Upload files**, and upload your image with the name `cover.png`.
+5. Edit `page.md` with the text of your page.
 
-**Correu mal?** Abre o separador **Actions**. Se a última linha estiver a vermelho, entra nela para veres o que corrigir.
+The project shows up on the site within 10 to 15 minutes.
 
-## Mais projetos
+**Something wrong?** Open the **Actions** tab. If the first line is red, open it to see what to fix.
 
-Cria uma pasta por projeto, com um `projeto.json` lá dentro. No GitHub, em **Add file** e **Create new file**, escreve `nome-do-projeto/projeto.json`: a barra cria a pasta. O nome da pasta fica no link, por isso evita mudá-lo depois.
+## More projects
 
-## O projeto.json
+Create one folder per project, with a `project.json` inside. On GitHub, choose **Add file** and **Create new file**, and type `project-name/project.json`: the slash creates the folder. The folder name goes into the link, so avoid changing it later.
 
-| Campo | O que é |
+## project.json
+
+| Field | What it is |
 |---|---|
-| `publicar` | `true` mostra o projeto, `false` esconde-o |
-| `nome` | Até 50 letras. É o único obrigatório |
-| `descricao` | Uma frase, até 140 letras |
-| `tags` | Até 6 hashtags, sem o `#` |
-| `cor` | Uma cor como `#1f7a8c`. [Escolher uma](https://www.google.com/search?q=color+picker) |
-| `padrao` | O tecido: `liso`, `riscas`, `bolinhas` ou `xadrez` |
-| `letra` | `normal`, `serifa`, `redonda` ou `maquina` |
-| `capa` | O nome do ficheiro da imagem |
-| `links` | Até 8 botões, cada um com `texto` e `url` |
-| `repositorio` | O código no GitHub, como `dono/nome`. Também serve para contar os downloads das releases |
-| `pessoas` | Todas as que ajudaram |
+| `publish` | `true` shows the project, `false` hides it |
+| `name` | Up to 50 letters. The only required field |
+| `description` | One sentence, up to 140 letters |
+| `language` | The language you write in, such as `en` or `pt` |
+| `tags` | Up to 6 hashtags, without the `#` |
+| `color` | A colour such as `#1f7a8c`. [Pick one](https://www.google.com/search?q=color+picker) |
+| `pattern` | The fabric: `plain`, `stripes`, `dots` or `gingham` |
+| `font` | `normal`, `serif`, `rounded` or `mono` |
+| `cover` | The file name of the image |
+| `links` | Up to 8 buttons, each with `text` and `url` |
+| `repository` | The code on GitHub, as `owner/name`. Also used to count release downloads |
+| `people` | Everyone who helped |
 
-O GitHub só conta downloads de ficheiros anexados a uma release.
+GitHub only counts downloads of files attached to a release.
 
-## Mencionar pessoas
+## Mention people
 
 ```json
-"pessoas": [
-  { "github": "maria", "papel": "Arte" },
-  { "nome": "João Silva", "papel": "Música", "link": "https://exemplo.pt" }
+"people": [
+  { "github": "maria", "role": "Art" },
+  { "name": "John Smith", "role": "Music", "link": "https://example.com" }
 ]
 ```
 
-Usa `github` para quem tem conta, ou `nome` para quem não tem. O `papel` e o `link` são opcionais. No `pagina.md`, escreve `@maria`. Pergunta às pessoas antes de as mencionares.
+Use `github` for people with an account, or `name` for people without one. `role` and `link` are optional. In `page.md`, write `@maria`. Ask people before you mention them.
 
-## O pagina.md
+## page.md
 
-| Escreves | Aparece |
+| You write | You get |
 |---|---|
-| `## Título` | Um título |
-| `**negrito**` e `*itálico*` | **negrito** e *itálico* |
-| `- ponto` | Uma lista |
-| `[texto](https://...)` | Um link |
-| `![descrição](foto.png)` | Uma imagem da mesma pasta |
-| Um link do YouTube sozinho numa linha | O vídeo |
+| `## Heading` | A heading |
+| `**bold**` and `*italic*` | **bold** and *italic* |
+| `- point` | A list |
+| `[text](https://...)` | A link |
+| `![description](photo.png)` | An image from the same folder |
+| A YouTube link alone on a line | The video |
 
-Imagens seguidas ficam lado a lado. Podem ter até 8 MB: o site reduz o tamanho sozinho. HTML e código próprio não funcionam.
+Images in a row sit side by side. They can be up to 8 MB: the site shrinks them for you. HTML and your own code do not work.
 
-## O teu perfil
+## Other languages
 
-No `perfil.json` podes pôr o teu nome, uma frase sobre ti e links. A fotografia é a da tua conta do GitHub.
+The site switches to each visitor's language. Your texts can too:
+
+- In `description`, in the `text` of links and in `role`, replace the text with `{ "en": "Play", "pt": "Jogar" }`.
+- For the page, create one file per language, such as `page.pt.md` or `page.fr.md`. `page.md` holds your main language.
+
+This is optional. Without it, people who don't understand your language can ask for an automatic translation.
+
+## Your profile
+
+In `profile.json` you can add your name, a line about you, and links. The photo is the one on your GitHub account.

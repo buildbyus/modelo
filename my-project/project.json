@@ -1,0 +1,31 @@
+{
+  "publish": false,
+  "name": "My project",
+  "description": "One short sentence that says what it is.",
+  "language": "en",
+  "tags": [
+    "game",
+    "web"
+  ],
+  "color": "#1f7a8c",
+  "pattern": "dots",
+  "font": "normal",
+  "cover": "cover.png",
+  "links": [
+    {
+      "text": "Open the project",
+      "url": "https://example.com"
+    }
+  ],
+  "repository": "",
+  "people": [
+    {
+      "github": "your-name",
+      "role": "Creator"
+    },
+    {
+      "name": "Someone without GitHub",
+      "role": "Music"
+    }
+  ]
+}
