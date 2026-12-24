@@ -1,0 +1,25 @@
+name: Verificar
+
+# Diz-te o que está mal nos teus ficheiros. Se ficar vermelho, abre-o para veres a explicação.
+on: push
+
+permissions:
+  contents: read
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          path: meu
+          persist-credentials: false
+      - uses: actions/checkout@v7
+        with:
+          repository: buildbyus/buildbyus.github.io
+          path: site
+          persist-credentials: false
+      - run: node site/gerador/verificar.mjs meu "$DONO"
+        env:
+          DONO: ${{ github.event.repository.name }}
