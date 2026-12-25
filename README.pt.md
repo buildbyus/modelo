@@ -12,7 +12,7 @@ Cada pasta deste repositório é um projeto no [site](https://buildbyus.github.i
 4. Para mudar a capa, volta à pasta, escolhe **Add file** e **Upload files**, e envia a tua imagem com o nome `cover.png`.
 5. Edita o `page.md` com o texto da página.
 
-O projeto aparece no site em 10 a 15 minutos.
+O projeto aparece no site em menos de 20 minutos.
 
 **Correu mal?** Abre o separador **Actions**. Se a última linha estiver a vermelho, entra nela para veres o que corrigir.
 

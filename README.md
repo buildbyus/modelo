@@ -12,7 +12,7 @@ Each folder in this repository is a project on the [site](https://buildbyus.gith
 4. To change the cover, go back to the folder, choose **Add file** and **Upload files**, and upload your image with the name `cover.png`.
 5. Edit `page.md` with the text of your page.
 
-The project shows up on the site within 10 to 15 minutes.
+The project shows up on the site within 20 minutes.
 
 **Something wrong?** Open the **Actions** tab. If the first line is red, open it to see what to fix.
 
