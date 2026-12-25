@@ -55,7 +55,7 @@ O GitHub só conta downloads de ficheiros anexados a uma release.
 ]
 ```
 
-**A outra pessoa também quer uma página do mesmo projeto?** Pode fazê-la no espaço dela. Se o primeiro botão tiver o mesmo link que o teu, as duas aparecem juntas no site, e passa-se de uma para a outra a deslizar.
+**A outra pessoa também quer uma página do mesmo projeto?** Pode fazê-la no espaço dela. Se o primeiro botão tiver o mesmo link que o teu, as duas aparecem juntas no site, e passa-se de uma para a outra a deslizar. Tu também podes fazer mais do que uma, por exemplo uma sobre o jogo e outra sobre os desenhos.
 
 Usa `github` para quem tem conta, ou `name` para quem não tem. O `role` e o `link` são opcionais. No `page.md`, escreve `@maria`. Pergunta às pessoas antes de as mencionares.
 

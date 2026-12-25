@@ -55,7 +55,7 @@ GitHub only counts downloads of files attached to a release.
 ]
 ```
 
-**Does someone else also want a page for the same project?** They can make it in their own space. If their first button has the same link as yours, both show up together on the site, and you swipe from one to the other.
+**Does someone else also want a page for the same project?** They can make it in their own space. If their first button has the same link as yours, both show up together on the site, and you swipe from one to the other. You can make more than one too, such as one about the game and one about the art.
 
 Use `github` for people with an account, or `name` for people without one. `role` and `link` are optional. In `page.md`, write `@maria`. Ask people before you mention them.
 
