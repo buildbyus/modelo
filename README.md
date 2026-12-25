@@ -1,26 +1,30 @@
 # Your space on Build By Us
 
-[Português](README.pt.md)
+[Em português](README.pt.md)
 
-Each folder in this repository is a project on the [site](https://buildbyus.github.io). You can do everything on the GitHub website, on your phone too.
+Each folder here is a project on the [site](https://buildbyus.github.io). Everything works in the browser, on your phone too.
 
-## Publish your first project
+## Publish in 3 steps
 
-1. Open the `my-project` folder, then `project.json`, and tap the pencil to edit it.
-2. Replace the texts with yours and change `"publish": false` to `"publish": true`.
-3. Tap **Commit changes**.
-4. To change the cover, go back to the folder, choose **Add file** and **Upload files**, and upload your image with the name `cover.png`.
-5. Edit `page.md` with the text of your page.
+1. **[Edit the project](../../edit/main/my-project/project.json).** Replace the texts with yours and change `"publish": false` to `"publish": true`.
+2. **[Write the page](../../edit/main/my-project/page.md).** Say what it is and why you made it.
+3. **[Upload a cover](../../upload/main/my-project).** Any image, named `cover.png`.
 
-The project shows up on the site within 20 minutes.
+After each step, tap **Commit changes**. The project shows up on the site within 20 minutes.
 
-**Something wrong?** Open the **Actions** tab. If the first line is red, open it to see what to fix.
+**Didn't show up?** Open [Actions](../../actions). If the first line is red, open it to see what to fix.
 
-## More projects
+## When you want more
+
+<details>
+<summary><b>Add another project</b></summary>
 
 Create one folder per project, with a `project.json` inside. On GitHub, choose **Add file** and **Create new file**, and type `project-name/project.json`: the slash creates the folder. The folder name goes into the link, so avoid changing it later.
 
-## project.json
+</details>
+
+<details>
+<summary><b>Everything you can change in project.json</b></summary>
 
 | Field | What it is |
 |---|---|
@@ -39,7 +43,10 @@ Create one folder per project, with a `project.json` inside. On GitHub, choose *
 
 GitHub only counts downloads of files attached to a release.
 
-## Mention people
+</details>
+
+<details>
+<summary><b>Mention who helped</b></summary>
 
 ```json
 "people": [
@@ -50,7 +57,10 @@ GitHub only counts downloads of files attached to a release.
 
 Use `github` for people with an account, or `name` for people without one. `role` and `link` are optional. In `page.md`, write `@maria`. Ask people before you mention them.
 
-## page.md
+</details>
+
+<details>
+<summary><b>Headings, images and videos on the page</b></summary>
 
 | You write | You get |
 |---|---|
@@ -63,7 +73,10 @@ Use `github` for people with an account, or `name` for people without one. `role
 
 Images in a row sit side by side. They can be up to 8 MB: the site shrinks them for you. HTML and your own code do not work.
 
-## Other languages
+</details>
+
+<details>
+<summary><b>Write in several languages</b></summary>
 
 The site switches to each visitor's language. Your texts can too:
 
@@ -72,6 +85,11 @@ The site switches to each visitor's language. Your texts can too:
 
 This is optional. Without it, people who don't understand your language can ask for an automatic translation.
 
-## Your profile
+</details>
+
+<details>
+<summary><b>Your name and links</b></summary>
 
 In `profile.json` you can add your name, a line about you, and links. The photo is the one on your GitHub account.
+
+</details>

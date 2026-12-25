@@ -1,26 +1,30 @@
 # O teu espaço no Build By Us
 
-[English](README.md)
+[In English](README.md)
 
-Cada pasta deste repositório é um projeto no [site](https://buildbyus.github.io). Podes fazer tudo no site do GitHub, também no telemóvel.
+Cada pasta daqui é um projeto no [site](https://buildbyus.github.io). Faz-se tudo no browser, também no telemóvel.
 
-## Publicar o primeiro projeto
+## Publicar em 3 passos
 
-1. Abre a pasta `my-project`, depois o `project.json`, e carrega no lápis para editar.
-2. Troca os textos pelos teus e muda `"publish": false` para `"publish": true`.
-3. Carrega em **Commit changes**.
-4. Para mudar a capa, volta à pasta, escolhe **Add file** e **Upload files**, e envia a tua imagem com o nome `cover.png`.
-5. Edita o `page.md` com o texto da página.
+1. **[Edita o projeto](../../edit/main/my-project/project.json).** Troca os textos pelos teus e muda `"publish": false` para `"publish": true`.
+2. **[Escreve a página](../../edit/main/my-project/page.md).** Diz o que é e porque o fizeste.
+3. **[Envia uma capa](../../upload/main/my-project).** Qualquer imagem, com o nome `cover.png`.
 
-O projeto aparece no site em menos de 20 minutos.
+No fim de cada passo, carrega em **Commit changes**. O projeto aparece no site em menos de 20 minutos.
 
-**Correu mal?** Abre o separador **Actions**. Se a última linha estiver a vermelho, entra nela para veres o que corrigir.
+**Não apareceu?** Abre as [Actions](../../actions). Se a primeira linha estiver a vermelho, entra nela para veres o que corrigir.
 
-## Mais projetos
+## Quando quiseres mais
+
+<details>
+<summary><b>Juntar outro projeto</b></summary>
 
 Cria uma pasta por projeto, com um `project.json` lá dentro. No GitHub, em **Add file** e **Create new file**, escreve `nome-do-projeto/project.json`: a barra cria a pasta. O nome da pasta fica no link, por isso evita mudá-lo depois.
 
-## O project.json
+</details>
+
+<details>
+<summary><b>Tudo o que podes mudar no project.json</b></summary>
 
 | Campo | O que é |
 |---|---|
@@ -39,7 +43,10 @@ Cria uma pasta por projeto, com um `project.json` lá dentro. No GitHub, em **Ad
 
 O GitHub só conta downloads de ficheiros anexados a uma release.
 
-## Mencionar pessoas
+</details>
+
+<details>
+<summary><b>Mencionar quem ajudou</b></summary>
 
 ```json
 "people": [
@@ -50,7 +57,10 @@ O GitHub só conta downloads de ficheiros anexados a uma release.
 
 Usa `github` para quem tem conta, ou `name` para quem não tem. O `role` e o `link` são opcionais. No `page.md`, escreve `@maria`. Pergunta às pessoas antes de as mencionares.
 
-## O page.md
+</details>
+
+<details>
+<summary><b>Títulos, imagens e vídeos na página</b></summary>
 
 | Escreves | Aparece |
 |---|---|
@@ -63,7 +73,10 @@ Usa `github` para quem tem conta, ou `name` para quem não tem. O `role` e o `li
 
 Imagens seguidas ficam lado a lado. Podem ter até 8 MB: o site reduz o tamanho sozinho. HTML e código próprio não funcionam.
 
-## Outras línguas
+</details>
+
+<details>
+<summary><b>Escrever em várias línguas</b></summary>
 
 O site muda para a língua de quem visita. Os teus textos também podem mudar:
 
@@ -72,6 +85,11 @@ O site muda para a língua de quem visita. Os teus textos também podem mudar:
 
 É opcional. Sem isto, quem não entender a tua língua pode pedir a tradução automática.
 
-## O teu perfil
+</details>
+
+<details>
+<summary><b>O teu nome e links</b></summary>
 
 No `profile.json` podes pôr o teu nome, uma frase sobre ti e links. A fotografia é a da tua conta do GitHub.
+
+</details>
