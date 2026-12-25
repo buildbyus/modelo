@@ -71,9 +71,10 @@ Use `github` for people with an account, or `name` for people without one. `role
 | `- point` | A list |
 | `[text](https://...)` | A link |
 | `![description](photo.png)` | An image from the same folder |
+| A table like this one, with `\|` | A table |
 | A YouTube link alone on a line | The video |
 
-Images in a row sit side by side. They can be up to 8 MB: the site shrinks them for you. HTML and your own code do not work.
+Images in a row sit side by side. They can be up to 8 MB: the site shrinks them for you. Other common GitHub formatting works too, but HTML pages and your own code do not.
 
 </details>
 

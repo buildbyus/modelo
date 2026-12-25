@@ -71,9 +71,10 @@ Usa `github` para quem tem conta, ou `name` para quem não tem. O `role` e o `li
 | `- ponto` | Uma lista |
 | `[texto](https://...)` | Um link |
 | `![descrição](foto.png)` | Uma imagem da mesma pasta |
+| Uma tabela como esta, com `\|` | Uma tabela |
 | Um link do YouTube sozinho numa linha | O vídeo |
 
-Imagens seguidas ficam lado a lado. Podem ter até 8 MB: o site reduz o tamanho sozinho. HTML e código próprio não funcionam.
+Imagens seguidas ficam lado a lado. Podem ter até 8 MB: o site reduz o tamanho sozinho. O resto da formatação habitual do GitHub também funciona, mas páginas HTML e código próprio não.
 
 </details>
 
