@@ -33,7 +33,7 @@ Create one folder per project, with a `project.json` inside. On GitHub, choose *
 | `pattern` | The fabric: `plain`, `stripes`, `dots` or `gingham` |
 | `font` | `normal`, `serif`, `rounded` or `mono` |
 | `cover` | The file name of the image |
-| `links` | Up to 8 buttons, each with `text` and `url` |
+| `links` | Up to 8 buttons, each with `text` and `url`. The first is the main one, such as **Play**: your page shows how many times it was used |
 | `repository` | The code on GitHub, as `owner/name`. Also used to count release downloads |
 | `people` | Everyone who helped |
 

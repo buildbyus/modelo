@@ -33,7 +33,7 @@ Cria uma pasta por projeto, com um `project.json` lá dentro. No GitHub, em **Ad
 | `pattern` | O tecido: `plain`, `stripes`, `dots` ou `gingham` |
 | `font` | `normal`, `serif`, `rounded` ou `mono` |
 | `cover` | O nome do ficheiro da imagem |
-| `links` | Até 8 botões, cada um com `text` e `url` |
+| `links` | Até 8 botões, cada um com `text` e `url`. O primeiro é o principal, como **Jogar**: a tua página mostra quantas vezes foi usado |
 | `repository` | O código no GitHub, como `dono/nome`. Também serve para contar os downloads das releases |
 | `people` | Todas as que ajudaram |
 
