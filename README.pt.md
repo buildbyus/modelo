@@ -19,7 +19,7 @@ No fim de cada passo, carrega em **Commit changes**. O projeto aparece no site e
 <details>
 <summary><b>Juntar outro projeto</b></summary>
 
-Cria uma pasta por projeto, com um `project.json` lá dentro. No GitHub, em **Add file** e **Create new file**, escreve `nome-do-projeto/project.json`: a barra cria a pasta. O nome da pasta fica no link, por isso evita mudá-lo depois.
+Cria uma pasta por projeto, com um `project.json` lá dentro. No GitHub, em **Add file** e **Create new file**, escreve `nome-do-projeto/project.json`: a barra cria a pasta. O nome da pasta fica no link. Se o mudares, o link antigo continua a funcionar e não perdes as visitas.
 
 </details>
 

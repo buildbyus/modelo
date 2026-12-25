@@ -19,7 +19,7 @@ After each step, tap **Commit changes**. The project shows up on the site within
 <details>
 <summary><b>Add another project</b></summary>
 
-Create one folder per project, with a `project.json` inside. On GitHub, choose **Add file** and **Create new file**, and type `project-name/project.json`: the slash creates the folder. The folder name goes into the link, so avoid changing it later.
+Create one folder per project, with a `project.json` inside. On GitHub, choose **Add file** and **Create new file**, and type `project-name/project.json`: the slash creates the folder. The folder name goes into the link. If you change it, the old link keeps working and you keep your visits.
 
 </details>
 
