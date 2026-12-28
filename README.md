@@ -39,6 +39,7 @@ Create one folder per project, with a `project.json` inside. On GitHub, choose *
 | `cover` | The file name of the image |
 | `links` | Up to 8 buttons, each with `text` and `url`. The first is the main one, such as **Play**: your page shows how many times it was used |
 | `repository` | The code on GitHub, as `owner/name`. Also used to count release downloads |
+| `part_of` | If it is part of another project of yours, the name of that folder. It shows up on its page |
 | `people` | Everyone who helped |
 
 GitHub only counts downloads of files attached to a release.

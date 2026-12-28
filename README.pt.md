@@ -39,6 +39,7 @@ Cria uma pasta por projeto, com um `project.json` lá dentro. No GitHub, em **Ad
 | `cover` | O nome do ficheiro da imagem |
 | `links` | Até 8 botões, cada um com `text` e `url`. O primeiro é o principal, como **Jogar**: a tua página mostra quantas vezes foi usado |
 | `repository` | O código no GitHub, como `dono/nome`. Também serve para contar os downloads das releases |
+| `part_of` | Se faz parte de outro projeto teu, o nome dessa pasta. Aparece na página dele |
 | `people` | Todas as que ajudaram |
 
 O GitHub só conta downloads de ficheiros anexados a uma release.
